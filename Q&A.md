@@ -1,9 +1,12 @@
-# Q&A 한 눈에 보기
+# 👀 Q&A 한 눈에 보기
 [작성 중 1](#작성-중-1)<br>
 [작성 중 2](#작성-중-2)<br>
 [작성 중 3](#작성-중-3)<br>
 [작성 중 4](#작성-중-4)<br>
 [작성 중 5](#작성-중-5)
+# 😢 찾으시는 오류 해결방법이 없으신가요?
+[![](https://dcbadge.limes.pink/api/server/INVITE)](https://discord.gg/f4PsyFMwFa)
+# Q&A
 ## 작성 중 1
 ![alt](https://placehold.co/600x400)
 ## 작성 중 2
