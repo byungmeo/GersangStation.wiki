@@ -5,28 +5,12 @@
 [오류4](#오류4)
 [오류5](#오류5)
 ## 오류1
-ㅇㅇ
-
-ㅇ
-ㅇ
-ㅇ
-ㅇ
-ㅇ
-ㅇ
-ㅇ
-ㅇ
-ㅇ
-ㅇ
-ㅇ
-ㅇ
-
-ㅇ
-ㅇ
-ㅇ
-ㅇ
-ㅇ
-ㅇ
+![alt](https://placehold.co/600x400)
 ## 오류2
+![alt](https://placehold.co/600x400)
 ## 오류3
+![alt](https://placehold.co/600x400)
 ## 오류4
+![alt](https://placehold.co/600x400)
 ## 오류5
+![alt](https://placehold.co/600x400)
