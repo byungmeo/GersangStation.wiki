@@ -5,7 +5,7 @@
 [작성 중 4](#작성-중-4)<br>
 [작성 중 5](#작성-중-5)
 # 😢 찾으시는 오류 해결방법이 없으신가요?
-[![](https://dcbadge.limes.pink/api/server/https://discord.gg/f4PsyFMwF)](https://discord.gg/f4PsyFMwFa)<br>
+[![](https://dcbadge.limes.pink/api/server/f4PsyFMwFa)](https://discord.gg/f4PsyFMwFa)<br>
 [![https://www.naver.com/](https://img.shields.io/badge/kakaotalk-ffcd00.svg?style=for-the-badge&logo=kakaotalk&logoColor=000000)](https://open.kakao.com/o/sXJQ1qPd)
 # Q&A
 ## 작성 중 1
