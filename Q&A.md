@@ -5,7 +5,8 @@
 [작성 중 4](#작성-중-4)<br>
 [작성 중 5](#작성-중-5)
 # 😢 찾으시는 오류 해결방법이 없으신가요?
-[![](https://dcbadge.limes.pink/api/server/INVITE)](https://discord.gg/f4PsyFMwFa)
+[![](https://dcbadge.limes.pink/api/server/INVITE)](https://discord.gg/f4PsyFMwFa)<br>
+![https://www.naver.com/](https://img.shields.io/badge/kakaotalk-ffcd00.svg?style=for-the-badge&logo=kakaotalk&logoColor=000000)
 # Q&A
 ## 작성 중 1
 ![alt](https://placehold.co/600x400)
