@@ -4,11 +4,17 @@
 [작성 중 3](#작성-중-3)<br>
 [작성 중 4](#작성-중-4)<br>
 [작성 중 5](#작성-중-5)
-# 😢 찾으시는 오류 해결방법이 없으신가요?
-## 디스코드
+
+***
+
+# 😢 찾을 수 없으신가요?
+## 문의용 디스코드 채널
 [![](https://dcbadge.limes.pink/api/server/f4PsyFMwFa)](https://discord.gg/f4PsyFMwFa)<br>
 ## 카카오톡 오픈톡방
 [![https://www.naver.com/](https://img.shields.io/badge/kakaotalk-ffcd00.svg?style=for-the-badge&logo=kakaotalk&logoColor=000000)](https://open.kakao.com/o/sXJQ1qPd)
+
+***
+
 # Q&A
 ## 작성 중 1
 ![alt](https://placehold.co/600x400)
