@@ -23,7 +23,7 @@
 <img width="356" height="235" alt="image" src="https://github.com/user-attachments/assets/262a19a5-23a1-4f34-9ee3-cb3ea954a065" /><br>
 <img width="465" height="518" alt="image" src="https://github.com/user-attachments/assets/ccec935d-cc3a-43ed-b744-a435de5c0a1c" /><br>
 <img width="471" height="518" alt="image" src="https://github.com/user-attachments/assets/5c27a007-2bf1-49eb-90bc-47f56d09572b" /><br>
-※ 유의 사항: C:\Windows\System32같은 관리자 계정으로도 특별 허가가 필요한 경로는 해결 방법 2와 같이 반드시 관리자 권한으로 실행하셔야 가능합니다.
+※ 유의 사항: C:\Windows\System32같은 관리자 계정으로도 특별 허가가 필요한 경로는 해결 방법 2와 같이 반드시 관리자 권한으로 실행하셔야 가능합니다. 거상 설치 경로를 다른 곳으로 옮겨보는 것도 고려해보세요.
 ### 해결 방법 2. 직접 관리자 권한으로 실행
 <img width="381" height="401" alt="image" src="https://github.com/user-attachments/assets/eacdfa4e-e6f9-4105-9631-169b4f5725af" /><br>
 마이크로소프트 공식 스토어에 게시하는 앱은 관리자 권한 정책이 엄격해서 제가 임의로 이 프로그램 실행 시 관리자권한을 요구하는 것이 불가능합니다.
