@@ -7,7 +7,7 @@
 
 ***
 
-# 😢 찾을 수 없으신가요?
+# 😢 해결 방법을 찾을 수 없으신가요?
 ## 문의용 디스코드 채널
 [![](https://dcbadge.limes.pink/api/server/f4PsyFMwFa)](https://discord.gg/f4PsyFMwFa)<br>
 ## 카카오톡 오픈톡방
