@@ -27,5 +27,5 @@
 ![alt](https://placehold.co/600x400)
 ## 작성 중 4
 ![alt](https://placehold.co/600x400)
-## Q.다클라생성이안됩니다
+## Q. 다클라생성이안됩니다
 ![alt](https://placehold.co/600x400)
