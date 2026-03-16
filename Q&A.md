@@ -1,6 +1,6 @@
 # 👀 Q&A 한 눈에 보기
 ## 앱 실행
-### [Q. 바탕화면에 바로가기는 못만드나요?]()
+### [Q. 바탕화면에 바로가기는 못만드나요?](#바탕화면-바로가기)
 
 ## 다클라 생성
 ### [Q. 다클라 생성이 안됩니다](#관리자-권한으로-실행)
@@ -19,16 +19,21 @@
 ## 바탕화면 바로가기
 만들 수는 있습니다. 하지만, 마우스 가두기 등 [일부 고급 기능 사용에 제한](#관리자-권한으로-실행)이 생기는 점 참고바랍니다.
 
+
 ***
 
 ## 관리자 권한으로 실행
 ### 앱 실행 방식 및 윈도우 계정 권한에 따른 기능표
 <img width="794" height="280" alt="제목 없음" src="https://github.com/user-attachments/assets/e7deeeee-a308-4766-b5bd-03300a2de149" />
 
-
 ### 방법 1. (권장) 앱 검색 - 관리자 권한 실행
 <img width="381" height="401" alt="image" src="https://github.com/user-attachments/assets/eacdfa4e-e6f9-4105-9631-169b4f5725af" /><br>
-현재로써는 이 방법이 모든 기능을 원활하게 사용할 수 있는 유일한 방법입니다.(바로가기로 불가능) 최대한 편하게 사용하실 수 있는 방법을 찾아보겠습니다.
+현재로써는 이 방법이 모든 기능을 원활하게 사용할 수 있는 유일한 방법입니다.(바로가기로 불가능)<br>
+
+<img width="773" height="537" alt="image" src="https://github.com/user-attachments/assets/c55e2380-9c10-41d9-a0c0-891c1c7fd274" />
+
+<img width="515" height="541" alt="image" src="https://github.com/user-attachments/assets/87000f0d-a2fd-4f7f-a819-c9e0c469f789" /><br>
+조금이라도 편하게 사용하시려면 시작 화면에 고정하신 후 우클릭을 눌러 관리자 권한으로 실행하시는 방법이 있습니다.
 
 ### 방법 2. 윈도우 계정 관리자 승격
 <img width="356" height="235" alt="image" src="https://github.com/user-attachments/assets/262a19a5-23a1-4f34-9ee3-cb3ea954a065" /><br>
