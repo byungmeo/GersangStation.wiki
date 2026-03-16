@@ -21,8 +21,11 @@
 대부분의 경우 거상 설치 경로에 파일을 수정할 권한이 없기 때문입니다.
 ### 해결 방법 1. 윈도우 계정에 관리자 권한 부여
 <img width="356" height="235" alt="image" src="https://github.com/user-attachments/assets/262a19a5-23a1-4f34-9ee3-cb3ea954a065" /><br>
+윈도우 검색창에 "netplwiz"를 검색한 후 열어주세요.<br><br>
 <img width="465" height="518" alt="image" src="https://github.com/user-attachments/assets/ccec935d-cc3a-43ed-b744-a435de5c0a1c" /><br>
+자신이 접속 중인 윈도우 계정에 해당하는 그룹 선택 후 속성을 눌러주세요. (이름은 다 다를 수 있습니다)<br><br>
 <img width="471" height="518" alt="image" src="https://github.com/user-attachments/assets/5c27a007-2bf1-49eb-90bc-47f56d09572b" /><br>
+그룹 등록 탭에서 관리자를 선택한 후 적용을 누르세요.<br><br>
 ※ 유의 사항: C:\Windows\System32같은 관리자 계정으로도 특별 허가가 필요한 경로는 해결 방법 2와 같이 반드시 관리자 권한으로 실행하셔야 가능합니다. 거상 설치 경로를 다른 곳으로 옮겨보는 것도 고려해보세요.
 ### 해결 방법 2. 직접 관리자 권한으로 실행
 <img width="381" height="401" alt="image" src="https://github.com/user-attachments/assets/eacdfa4e-e6f9-4105-9631-169b4f5725af" /><br>
