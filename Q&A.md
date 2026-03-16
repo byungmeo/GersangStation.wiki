@@ -1,6 +1,6 @@
 # 👀 Q&A 한 눈에 보기
 ## 앱 실행
-### [Q. 바탕화면에 바로가기는 못만드나요?](#바탕화면-바로가기)
+### [Q. 바탕화면에 바로가기는 못만드나요?](#방법-1-앱-바로가기-생성-및-우클릭-관리자-권한-실행)
 
 ## 다클라 생성
 ### [Q. 다클라 생성이 안됩니다](#관리자-권한으로-실행)
@@ -24,18 +24,25 @@
 
 ## 관리자 권한으로 실행
 ### 앱 실행 방식 및 윈도우 계정 권한에 따른 기능표
-<img width="794" height="280" alt="제목 없음" src="https://github.com/user-attachments/assets/e7deeeee-a308-4766-b5bd-03300a2de149" />
+<img width="1115" height="362" alt="제목 없음" src="https://github.com/user-attachments/assets/e1ab2594-c4f9-49f0-a5b7-9c0789bde35a" />
 
-### 방법 1. (권장) 앱 검색 - 관리자 권한 실행
+### 방법 1. 앱 바로가기 생성 및 우클릭 - 관리자 권한 실행
+<img width="399" height="206" alt="image" src="https://github.com/user-attachments/assets/01173a71-1db9-4bf4-881a-27654ead2a8b" /><br>
+Windows + R 키를 눌러 실행 창을 여신 후 ```shell:AppsFolder```를 입력하여 확인을 누르세요.<br><br>
+<img width="765" height="397" alt="image" src="https://github.com/user-attachments/assets/78cb2fe5-97ee-4e09-a710-3fb22bf6d321" /><br>
+앱을 검색하셔서 찾으신 후 우클릭 - 바로 가기 만들기<br><br>
+<img width="352" height="133" alt="image" src="https://github.com/user-attachments/assets/ad4e6503-0234-4f7d-814f-716b9ec5d6bb" /><br>
+경고 창이 뜨면 '예'를 눌러주세요.<br><br>
+<img width="287" height="201" alt="image" src="https://github.com/user-attachments/assets/66c58c4b-c8ab-415e-a5d5-3a6af38b8158" /><br>
+바탕화면에 생성된 바로가기를 우클릭 하여 관리자 권한으로 실행하시면 됩니다.<br>
+저도 이 방법이 불편하기 때문에 별에 별 방법을 다 찾아보았지만 찾지 못하였습니다. 양해부탁드립니다..
+
+### 방법 2. 앱 검색 또는 시작 메뉴 - 관리자 권한 실행
 <img width="381" height="401" alt="image" src="https://github.com/user-attachments/assets/eacdfa4e-e6f9-4105-9631-169b4f5725af" /><br>
-현재로써는 이 방법이 모든 기능을 원활하게 사용할 수 있는 유일한 방법입니다.(바로가기로 불가능)<br>
-
-<img width="773" height="537" alt="image" src="https://github.com/user-attachments/assets/c55e2380-9c10-41d9-a0c0-891c1c7fd274" />
-
+<img width="773" height="537" alt="image" src="https://github.com/user-attachments/assets/c55e2380-9c10-41d9-a0c0-891c1c7fd274" /><br>
 <img width="515" height="541" alt="image" src="https://github.com/user-attachments/assets/87000f0d-a2fd-4f7f-a819-c9e0c469f789" /><br>
-조금이라도 편하게 사용하시려면 시작 화면에 고정하신 후 우클릭을 눌러 관리자 권한으로 실행하시는 방법이 있습니다.
 
-### 방법 2. 윈도우 계정 관리자 승격
+### 방법 3. 윈도우 계정 관리자 승격 (일부 기능 사용 제한)
 <img width="356" height="235" alt="image" src="https://github.com/user-attachments/assets/262a19a5-23a1-4f34-9ee3-cb3ea954a065" /><br>
 윈도우 검색창에 "netplwiz"를 검색한 후 열어주세요.<br><br>
 <img width="465" height="518" alt="image" src="https://github.com/user-attachments/assets/ccec935d-cc3a-43ed-b744-a435de5c0a1c" /><br>
