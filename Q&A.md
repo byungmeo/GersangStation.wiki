@@ -1,7 +1,8 @@
 # 👀 Q&A 한 눈에 보기
 ## 앱 실행
 ### [Q. 바탕화면에 바로가기는 못만드나요?](#방법-1-앱-바로가기-생성-및-우클릭---관리자-권한-실행)
-
+## 계정
+### [Q. 계정 불러오기에 계속 실패합니다(자격 증명 저장소 오류)](#자격-증명-저장소-오류)
 ## 다클라 생성
 ### [Q. 다클라 생성이 안됩니다](#관리자-권한으로-실행)
 
@@ -44,3 +45,11 @@ Windows + R 키를 눌러 실행 창을 여신 후 ```shell:AppsFolder```를 입
 <img width="471" height="518" alt="image" src="https://github.com/user-attachments/assets/5c27a007-2bf1-49eb-90bc-47f56d09572b" /><br>
 그룹 등록 탭에서 관리자를 선택한 후 적용을 누르세요.<br><br>
 ※ 유의 사항: 마우스 가두기, 창 전환 기능은 이 방법 만으로는 활성화 할 수 없습니다.
+
+## 자격 증명 저장소 오류
+<img width="363" height="238" alt="image" src="https://github.com/user-attachments/assets/eb05f549-2c61-4e62-acae-817fecd19861" /><br>
+윈도우 검색창에 "서비스"를 입력하신 후 실행해주세요.<br><br>
+<img width="422" height="240" alt="image" src="https://github.com/user-attachments/assets/9cde5d46-fefb-407a-807f-79834875764d" /><br>
+Credential Manager를 찾은 후 우클릭 - 속성<br><br>
+<img width="463" height="526" alt="image" src="https://github.com/user-attachments/assets/0a9deb49-c7d3-4e9e-8308-e926062a1a7b" /><br>
+시작 유형을 "수동"으로 설정 후 시작 버튼을 눌러 실행하시고 적용 버튼을 눌러주세요. (이미 실행 중인 경우 중지 후 시작)
