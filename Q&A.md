@@ -47,6 +47,19 @@ Windows + R 키를 눌러 실행 창을 여신 후 ```shell:AppsFolder```를 입
 그룹 등록 탭에서 관리자를 선택한 후 적용을 누르세요.<br><br>
 ※ 유의 사항: 마우스 가두기, 창 전환 기능은 이 방법 만으로는 활성화 할 수 없습니다.
 
+### 방법 4. UAC(사용자 계정 컨트롤) 비활성화
+<strong>⚠️ 이 방법 사용 시 모든 프로그램이 관리자 권한으로 실행되기 때문에 권장하지 않습니다.</strong><br><br>
+<img width="399" height="206" alt="image" src="https://github.com/user-attachments/assets/21486050-5a23-43a6-a136-6c152e3b62e8" /><br>
+```Windows + R``` 키를 누르신 뒤 ```regedit``` 을 입력하시고 엔터를 눌러주세요.<br><br>
+<img width="762" height="482" alt="image" src="https://github.com/user-attachments/assets/cf0db011-c2ed-43cc-8a66-582119f2e24e" /><br>
+주소창에 ```컴퓨터\HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System``` 를 입력하시고 엔터를 눌러주세요.<br><br>
+<img width="514" height="325" alt="image" src="https://github.com/user-attachments/assets/a786d0e3-2efe-429e-a8f6-05cb19064d87" /><br>
+```EnableLUA```를 더블클릭 하신 뒤 값을 ```0```으로 바꾸시고 확인을 누르시면 끝입니다.<br><br>
+<img width="429" height="185" alt="image" src="https://github.com/user-attachments/assets/4379eea0-9d01-429a-90f1-07cfa7502b45" /><br>
+만약, ```EnableLUA```를 찾으실 수 없다면 ```우클릭 - 새로 만들기(N) - DWORD 32비트 값(D)```를 눌러 새로운 값을 생성해주세요.
+<img width="108" height="29" alt="image" src="https://github.com/user-attachments/assets/bca7d7e1-a21e-42fc-a152-931ba33b02ba" /><br>
+이름을 ```EnableLUA```로 설정하시고 더블클릭 후 값을 ```0```으로 바꾸시면 됩니다.
+
 ## 자격 증명 저장소 오류
 <img width="363" height="238" alt="image" src="https://github.com/user-attachments/assets/eb05f549-2c61-4e62-acae-817fecd19861" /><br>
 윈도우 검색창에 "서비스"를 입력하신 후 실행해주세요.<br><br>
