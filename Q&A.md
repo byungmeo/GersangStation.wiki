@@ -51,7 +51,7 @@
 <img width="399" height="206" alt="image" src="https://github.com/user-attachments/assets/21486050-5a23-43a6-a136-6c152e3b62e8" /><br>
 ```Windows + R``` 키를 누르신 뒤 ```regedit``` 을 입력하시고 엔터를 눌러주세요.<br><br>
 <img width="762" height="482" alt="image" src="https://github.com/user-attachments/assets/cf0db011-c2ed-43cc-8a66-582119f2e24e" /><br>
-주소창에 ```컴퓨터\HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System``` 를 입력하시고 엔터를 눌러주세요.<br><br>
+주소창에 ```컴퓨터\HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System``` 를 복사-붙여넣기 하신 뒤 엔터를 눌러주세요.<br><br>
 <img width="514" height="325" alt="image" src="https://github.com/user-attachments/assets/a786d0e3-2efe-429e-a8f6-05cb19064d87" /><br>
 ```EnableLUA```를 더블클릭 하신 뒤 값을 ```0```으로 바꾸시고 확인을 누르시면 끝입니다.<br><br>
 <img width="429" height="185" alt="image" src="https://github.com/user-attachments/assets/4379eea0-9d01-429a-90f1-07cfa7502b45" /><br>
