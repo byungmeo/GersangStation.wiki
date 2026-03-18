@@ -11,7 +11,7 @@
 
 # 😢 해결 방법을 찾을 수 없으신가요?
 ## 문의용 디스코드 채널
-[![](https://dcbadge.limes.pink/api/server/f4PsyFMwFa)](https://discord.gg/f4PsyFMwFa)<br>
+[![](https://dcbadge.limes.pink/api/server/kjgB2eKb)](https://discord.gg/kjgB2eKb)<br>
 ## 카카오톡 오픈톡방
 [![https://www.naver.com/](https://img.shields.io/badge/kakaotalk-ffcd00.svg?style=for-the-badge&logo=kakaotalk&logoColor=000000)](https://open.kakao.com/o/sXJQ1qPd)
 
