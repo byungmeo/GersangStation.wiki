@@ -19,7 +19,6 @@
 
 # 📚 Q&A
 ## 관리자 권한으로 실행
-### ⚠️ 이미 관리자 권한으로 실행하셨는데도 권한이 부족하다고 뜬다면 무시하고 진행해보세요.
 ### 앱 실행 방식 및 윈도우 계정 권한에 따른 기능표
 <img width="892" height="289" alt="제목 없음" src="https://github.com/user-attachments/assets/e1ab2594-c4f9-49f0-a5b7-9c0789bde35a" />
 
