@@ -47,7 +47,7 @@
 ※ 유의 사항: 마우스 가두기, 창 전환 기능은 이 방법 만으로는 활성화 할 수 없습니다.
 
 ### 방법 4. UAC(사용자 계정 컨트롤) 비활성화
-<strong>⚠️ 이 방법 사용 시 모든 프로그램이 관리자 권한으로 실행되기 때문에 권장하지 않습니다.</strong><br><br>
+<strong>⚠️ 이 방법 사용 시 모든 프로그램이 관리자 권한으로 실행되기 때문에 권장하지 않습니다. 컴퓨터 보안에 자신 있으신 분만..</strong><br><br>
 <img width="399" height="206" alt="image" src="https://github.com/user-attachments/assets/21486050-5a23-43a6-a136-6c152e3b62e8" /><br>
 ```Windows + R``` 키를 누르신 뒤 ```regedit``` 을 입력하시고 엔터를 눌러주세요.<br><br>
 <img width="762" height="482" alt="image" src="https://github.com/user-attachments/assets/cf0db011-c2ed-43cc-8a66-582119f2e24e" /><br>
